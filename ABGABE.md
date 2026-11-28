@@ -21,13 +21,13 @@ Vollständige Namen und die Zuordnung zu den GitHub-Benutzernamen meldet ihr in 
 
 Status: noch nicht freigegeben, in Arbeit oder erledigt.
 
-| Aufgabe | Status         | Issues / Pull Requests                                                                                                                    | Neue Tests bzw. CI-Nachweis |
-| --- |----------------|-------------------------------------------------------------------------------------------------------------------------------------------| --- |
-| 1: Modulo | erledigt       | [Issue #3](https://github.com/SarahKha1/calculator-gruppe-c/issues/3)                                                                                                                                          | testModuloOperation, testModuloWithoutRemainder, testModuloWithNegativeNumber, testModuloByZero, testModuloWithOneNumber; |
-| 2: E2E-Tests | erledigt       | [Issue #4](https://github.com/SarahKha1/calculator-gruppe-c/issues/4)                                                                                                                       | EndToEndTest.java mit testAddition und testDivision, zwei neue XML-Testdateien (e2eTest01.xml, e2eTest02.xml) |
-| 3: sin/cos | erledigt  | [Issue #1](https://github.com/SarahKha1/calculator-gruppe-c/issues/1), [Pull Request #2](https://github.com/SarahKha1/calculator-gruppe-c/pull/2) | 6 Unit-Tests, 2 E2E-Tests (e2eSin.xml, e2eCos.xml), CI: 24 Tests erfolgreich, 0 Fehler |
-| 4: Skalarprodukt | noch ausfüllen | noch ausfüllen                                                                                                                            | noch ausfüllen |
-| CI | noch ausfüllen | noch ausfüllen                                                                                                                            | noch ausfüllen |
+| Aufgabe | Status         | Issues / Pull Requests                                                                                                                           | Neue Tests bzw. CI-Nachweis                                                                                              |
+| --- |----------------|--------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------|
+| 1: Modulo | erledigt       | [Issue #3](https://github.com/SarahKha1/calculator-gruppe-c/issues/3)                                                                            | testModuloOperation, testModuloWithoutRemainder, testModuloWithNegativeNumber, testModuloByZero, testModuloWithOneNumber; |
+| 2: E2E-Tests | erledigt       | [Issue #4](https://github.com/SarahKha1/calculator-gruppe-c/issues/4)                                                                            | EndToEndTest.java mit testAddition und testDivision, zwei neue XML-Testdateien (e2eTest01.xml, e2eTest02.xml)            |
+| 3: sin/cos | erledigt       | [Issue #1](https://github.com/SarahKha1/calculator-gruppe-c/issues/1), [Pull Request #2](https://github.com/SarahKha1/calculator-gruppe-c/pull/2) | 6 Unit-Tests, 2 E2E-Tests (e2eSin.xml, e2eCos.xml), CI: 24 Tests erfolgreich, 0 Fehler                                   |
+| 4: Skalarprodukt | erledigt       | [Pull Request #5](https://github.com/SarahKha1/calculator-gruppe-c/pull/5)                                                                       | noch ausfüllen |
+| CI | noch ausfüllen | noch ausfüllen                                                                                                                                   | noch ausfüllen                                                                                                           |
 
 ## Zusammenarbeit
 
