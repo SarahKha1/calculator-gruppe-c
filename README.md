@@ -6,10 +6,10 @@ automatisierte Tests und die Zusammenarbeit in eurer Moodle-Gruppe.
 
 ## Gruppenmitglieder – Gruppe C
 
-- SarahKha1
-- AdeaB5
-- RamzyYoussef
-- NataliiaVoroninaCampus02AT
+- SarahKha1 (Sarah Khalil)
+- AdeaB5 (Adea Bylygbashi)
+- RamzyYoussef (Ramzy Youssef) 
+- NataliiaVoroninaCampus02AT (Nataliia Voronina)
 
 
 ## Einstieg
