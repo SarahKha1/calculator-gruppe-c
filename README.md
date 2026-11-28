@@ -3,6 +3,15 @@
 In diesem Projekt erweitert ihr einen kleinen Taschenrechner. Ihr übt Git,
 automatisierte Tests und die Zusammenarbeit in eurer Moodle-Gruppe.
 
+
+## Gruppenmitglieder – Gruppe C
+
+- SarahKha1
+- AdeaB5
+- RamzyYoussef
+- NataliiaVoroninaCampus02AT
+
+
 ## Einstieg
 
 1. **Eine Person pro Moodle-Gruppe** öffnet
